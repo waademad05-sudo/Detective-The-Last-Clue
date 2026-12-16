@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Splash.unity
+    guid: 69cb16f60a853054aaf51501f0b7bcfb
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 9bf3a34e4fed27e4fbee121a21639fe7
+  - enabled: 1
+    path: Assets/Scenes/CaseSelect.unity
+    guid: 4d45c1874aee389488f90401b0e3634f
+  - enabled: 1
+    path: Assets/Scenes/Investigation.unity
+    guid: 54628af83666f7f4f973ef382ff4665a
+  - enabled: 1
+    path: Assets/Scenes/CaseResult.unity
+    guid: d7d5cf8e194664846863e9077ad76191
+  - enabled: 1
+    path: Assets/Scenes/Finale.unity
+    guid: fe7d2ac2310cdae46a13ce0f2b20f7d1
+  m_configObjects: {}
